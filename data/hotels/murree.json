@@ -1,0 +1,62 @@
+[
+  {
+    "id": "2-1",
+    "name": "Murree Trail Guesthouse",
+    "destination": "Murree",
+    "category": "cheap",
+    "price_per_night": 3100,
+    "rating": 4.2,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Courtyard"
+    ],
+    "image": "/static/images/hotels/stay-12.jpg",
+    "description": "A small family-run guesthouse with a shared courtyard."
+  },
+  {
+    "id": "2-2",
+    "name": "Murree Terrace Inn",
+    "destination": "Murree",
+    "category": "cheap",
+    "price_per_night": 4150,
+    "rating": 4.4,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Terrace"
+    ],
+    "image": "/static/images/hotels/stay-20.jpg",
+    "description": "A simple inn with a terrace for breakfast."
+  },
+  {
+    "id": "2-3",
+    "name": "Murree Garden Lodge",
+    "destination": "Murree",
+    "category": "mid",
+    "price_per_night": 8300,
+    "rating": 4.5,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Lounge"
+    ],
+    "image": "/static/images/hotels/stay-01.jpg",
+    "description": "A quiet lodge with a garden and guest lounge."
+  },
+  {
+    "id": "2-4",
+    "name": "Murree Summit Retreat",
+    "destination": "Murree",
+    "category": "expensive",
+    "price_per_night": 20600,
+    "rating": 4.7,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Room service"
+    ],
+    "image": "/static/images/hotels/stay-18.jpg",
+    "description": "A full-service retreat with spacious rooms."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "9-1",
+    "name": "Hunza Trail Guesthouse",
+    "destination": "Hunza",
+    "category": "cheap",
+    "price_per_night": 3800,
+    "rating": 4.3,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Courtyard"
+    ],
+    "image": "/static/images/hotels/stay-13.jpg",
+    "description": "A small family-run guesthouse with a shared courtyard."
+  },
+  {
+    "id": "9-2",
+    "name": "Hunza Terrace Inn",
+    "destination": "Hunza",
+    "category": "cheap",
+    "price_per_night": 4850,
+    "rating": 4.4,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Terrace"
+    ],
+    "image": "/static/images/hotels/stay-12.jpg",
+    "description": "A simple inn with a terrace for breakfast."
+  },
+  {
+    "id": "9-3",
+    "name": "Hunza Garden Lodge",
+    "destination": "Hunza",
+    "category": "mid",
+    "price_per_night": 8000,
+    "rating": 4.5,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Lounge"
+    ],
+    "image": "/static/images/hotels/stay-23.jpg",
+    "description": "A quiet lodge with a garden and guest lounge."
+  },
+  {
+    "id": "9-4",
+    "name": "Hunza Summit Retreat",
+    "destination": "Hunza",
+    "category": "expensive",
+    "price_per_night": 21300,
+    "rating": 4.7,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Room service"
+    ],
+    "image": "/static/images/hotels/stay-23.jpg",
+    "description": "A full-service retreat with spacious rooms."
+  }
+]

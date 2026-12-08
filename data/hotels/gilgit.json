@@ -1,0 +1,62 @@
+[
+  {
+    "id": "11-1",
+    "name": "Gilgit Trail Guesthouse",
+    "destination": "Gilgit",
+    "category": "cheap",
+    "price_per_night": 4000,
+    "rating": 4.2,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Courtyard"
+    ],
+    "image": "/static/images/hotels/stay-20.jpg",
+    "description": "A small family-run guesthouse with a shared courtyard."
+  },
+  {
+    "id": "11-2",
+    "name": "Gilgit Terrace Inn",
+    "destination": "Gilgit",
+    "category": "cheap",
+    "price_per_night": 5050,
+    "rating": 4.4,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Terrace"
+    ],
+    "image": "/static/images/hotels/stay-01.jpg",
+    "description": "A simple inn with a terrace for breakfast."
+  },
+  {
+    "id": "11-3",
+    "name": "Gilgit Garden Lodge",
+    "destination": "Gilgit",
+    "category": "mid",
+    "price_per_night": 9200,
+    "rating": 4.5,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Lounge"
+    ],
+    "image": "/static/images/hotels/stay-06.jpg",
+    "description": "A quiet lodge with a garden and guest lounge."
+  },
+  {
+    "id": "11-4",
+    "name": "Gilgit Summit Retreat",
+    "destination": "Gilgit",
+    "category": "expensive",
+    "price_per_night": 21500,
+    "rating": 4.7,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Room service"
+    ],
+    "image": "/static/images/hotels/stay-13.jpg",
+    "description": "A full-service retreat with spacious rooms."
+  }
+]

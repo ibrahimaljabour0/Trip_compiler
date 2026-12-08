@@ -1,0 +1,62 @@
+[
+  {
+    "id": "5-1",
+    "name": "Shogran Trail Guesthouse",
+    "destination": "Shogran",
+    "category": "cheap",
+    "price_per_night": 3400,
+    "rating": 4.2,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Courtyard"
+    ],
+    "image": "/static/images/hotels/stay-19.jpg",
+    "description": "A small family-run guesthouse with a shared courtyard."
+  },
+  {
+    "id": "5-2",
+    "name": "Shogran Terrace Inn",
+    "destination": "Shogran",
+    "category": "cheap",
+    "price_per_night": 4450,
+    "rating": 4.4,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Terrace"
+    ],
+    "image": "/static/images/hotels/stay-18.jpg",
+    "description": "A simple inn with a terrace for breakfast."
+  },
+  {
+    "id": "5-3",
+    "name": "Shogran Garden Lodge",
+    "destination": "Shogran",
+    "category": "mid",
+    "price_per_night": 8600,
+    "rating": 4.5,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Lounge"
+    ],
+    "image": "/static/images/hotels/stay-15.jpg",
+    "description": "A quiet lodge with a garden and guest lounge."
+  },
+  {
+    "id": "5-4",
+    "name": "Shogran Summit Retreat",
+    "destination": "Shogran",
+    "category": "expensive",
+    "price_per_night": 20900,
+    "rating": 4.7,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Room service"
+    ],
+    "image": "/static/images/hotels/stay-14.jpg",
+    "description": "A full-service retreat with spacious rooms."
+  }
+]

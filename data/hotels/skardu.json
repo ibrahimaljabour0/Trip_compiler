@@ -1,0 +1,62 @@
+[
+  {
+    "id": "10-1",
+    "name": "Skardu Trail Guesthouse",
+    "destination": "Skardu",
+    "category": "cheap",
+    "price_per_night": 3900,
+    "rating": 4.2,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Courtyard"
+    ],
+    "image": "/static/images/hotels/stay-14.jpg",
+    "description": "A small family-run guesthouse with a shared courtyard."
+  },
+  {
+    "id": "10-2",
+    "name": "Skardu Terrace Inn",
+    "destination": "Skardu",
+    "category": "cheap",
+    "price_per_night": 4950,
+    "rating": 4.3,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Terrace"
+    ],
+    "image": "/static/images/hotels/stay-18.jpg",
+    "description": "A simple inn with a terrace for breakfast."
+  },
+  {
+    "id": "10-3",
+    "name": "Skardu Garden Lodge",
+    "destination": "Skardu",
+    "category": "mid",
+    "price_per_night": 9100,
+    "rating": 4.5,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Lounge"
+    ],
+    "image": "/static/images/hotels/stay-12.jpg",
+    "description": "A quiet lodge with a garden and guest lounge."
+  },
+  {
+    "id": "10-4",
+    "name": "Skardu Summit Retreat",
+    "destination": "Skardu",
+    "category": "expensive",
+    "price_per_night": 21400,
+    "rating": 4.6,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Room service"
+    ],
+    "image": "/static/images/hotels/stay-04.jpg",
+    "description": "A full-service retreat with spacious rooms."
+  }
+]

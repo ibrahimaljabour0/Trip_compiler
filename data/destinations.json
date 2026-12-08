@@ -1,0 +1,270 @@
+[
+  {
+    "name": "Islamabad",
+    "aliases": [
+      "islamabad",
+      "isb"
+    ],
+    "region": "Islamabad",
+    "transport_cost_per_person": 0,
+    "food_per_day_per_person": 950,
+    "attractions": [
+      "Faisal Mosque",
+      "Daman-e-Koh",
+      "Lok Virsa Museum",
+      "Pakistan Monument",
+      "Rawal Lake"
+    ],
+    "best_season": "October–March",
+    "description": "A leafy gateway beneath the Margalla Hills."
+  },
+  {
+    "name": "Murree",
+    "aliases": [
+      "murree",
+      "muree"
+    ],
+    "region": "Punjab-Murree",
+    "transport_cost_per_person": 2300,
+    "food_per_day_per_person": 950,
+    "attractions": [
+      "Pindi Point",
+      "Kashmir Point",
+      "Mall Road",
+      "Patriata",
+      "Sozo Adventure Park"
+    ],
+    "best_season": "April–October",
+    "description": "Pine ridges and colonial-era walks above the plains."
+  },
+  {
+    "name": "Naran",
+    "aliases": [
+      "naran",
+      "naraan"
+    ],
+    "region": "Khyber Pakhtunkhwa",
+    "transport_cost_per_person": 4800,
+    "food_per_day_per_person": 1200,
+    "attractions": [
+      "Lake Saif ul Malook",
+      "Lalazar",
+      "Babusar Pass",
+      "Lulusar Lake",
+      "Kunhar riverfront"
+    ],
+    "best_season": "June–September",
+    "description": "An alpine base beside the Kunhar River."
+  },
+  {
+    "name": "Kaghan",
+    "aliases": [
+      "kaghan",
+      "kagan"
+    ],
+    "region": "Khyber Pakhtunkhwa",
+    "transport_cost_per_person": 4200,
+    "food_per_day_per_person": 1050,
+    "attractions": [
+      "Kaghan Bazaar",
+      "Kunhar River",
+      "Kiwai waterfall",
+      "Sharan Forest",
+      "Danna Meadows"
+    ],
+    "best_season": "May–September",
+    "description": "River villages lead into forested side valleys."
+  },
+  {
+    "name": "Shogran",
+    "aliases": [
+      "shogran",
+      "shograan"
+    ],
+    "region": "Khyber Pakhtunkhwa",
+    "transport_cost_per_person": 4600,
+    "food_per_day_per_person": 1050,
+    "attractions": [
+      "Siri Meadows",
+      "Paye Meadows",
+      "Shogran Plateau",
+      "Kiwai waterfall",
+      "Forest Rest House grounds"
+    ],
+    "best_season": "May–September",
+    "description": "A high plateau overlooking the Kaghan Valley."
+  },
+  {
+    "name": "Swat",
+    "aliases": [
+      "swat",
+      "sawat"
+    ],
+    "region": "Khyber Pakhtunkhwa",
+    "transport_cost_per_person": 3800,
+    "food_per_day_per_person": 1000,
+    "attractions": [
+      "Swat Museum",
+      "Butkara Stupa",
+      "White Palace",
+      "Fizagat Park",
+      "Mingora Bazaar"
+    ],
+    "best_season": "April–October",
+    "description": "Explore Swat's Buddhist heritage and riverside towns."
+  },
+  {
+    "name": "Kalam",
+    "aliases": [
+      "kalam",
+      "kalaam"
+    ],
+    "region": "Khyber Pakhtunkhwa",
+    "transport_cost_per_person": 5900,
+    "food_per_day_per_person": 1200,
+    "attractions": [
+      "Ushu Forest",
+      "Matiltan",
+      "Mahodand Lake",
+      "Gabral Valley",
+      "Kalam Bazaar"
+    ],
+    "best_season": "June–September",
+    "description": "Cedar forest gives way to lakes and glacial valleys."
+  },
+  {
+    "name": "Malam Jabba",
+    "aliases": [
+      "malam jabba",
+      "malamjabba"
+    ],
+    "region": "Khyber Pakhtunkhwa",
+    "transport_cost_per_person": 5000,
+    "food_per_day_per_person": 1300,
+    "attractions": [
+      "Ski slopes",
+      "Chairlift viewpoint",
+      "Sampsons forest trail",
+      "Malam village",
+      "Jabba ridgeline"
+    ],
+    "best_season": "December–February or June–September",
+    "description": "Mountain trails and winter slopes above Swat."
+  },
+  {
+    "name": "Hunza",
+    "aliases": [
+      "hunza",
+      "hunzaa",
+      "hunzah"
+    ],
+    "region": "Gilgit-Baltistan",
+    "transport_cost_per_person": 8500,
+    "food_per_day_per_person": 1300,
+    "attractions": [
+      "Baltit Fort",
+      "Altit Fort",
+      "Eagle's Nest",
+      "Attabad Lake",
+      "Passu Cones"
+    ],
+    "best_season": "May–October",
+    "description": "Terraced villages face the peaks of the Karakoram."
+  },
+  {
+    "name": "Skardu",
+    "aliases": [
+      "skardu",
+      "sakardu"
+    ],
+    "region": "Gilgit-Baltistan",
+    "transport_cost_per_person": 9500,
+    "food_per_day_per_person": 1450,
+    "attractions": [
+      "Upper Kachura Lake",
+      "Satpara Lake",
+      "Kharpocho Fort",
+      "Katpana Desert",
+      "Shigar Fort"
+    ],
+    "best_season": "May–September",
+    "description": "Wide sand valleys meet granite peaks in Baltistan."
+  },
+  {
+    "name": "Gilgit",
+    "aliases": [
+      "gilgit",
+      "gilgitt"
+    ],
+    "region": "Gilgit-Baltistan",
+    "transport_cost_per_person": 7200,
+    "food_per_day_per_person": 1200,
+    "attractions": [
+      "Kargah Buddha",
+      "Gilgit Bazaar",
+      "Danyore Bridge",
+      "Naltar Valley",
+      "Bagrot Valley"
+    ],
+    "best_season": "April–October",
+    "description": "A river crossroads on the Karakoram Highway."
+  },
+  {
+    "name": "Fairy Meadows",
+    "aliases": [
+      "fairy meadows",
+      "fairy meadow"
+    ],
+    "region": "Gilgit-Baltistan",
+    "transport_cost_per_person": 12500,
+    "food_per_day_per_person": 1600,
+    "attractions": [
+      "Fairy Meadows viewpoint",
+      "Beyal Camp",
+      "Reflection Lake",
+      "Raikot Glacier viewpoint",
+      "Tato trail"
+    ],
+    "best_season": "June–September",
+    "description": "Alpine clearings overlook the Raikot face of Nanga Parbat."
+  },
+  {
+    "name": "Neelum Valley",
+    "aliases": [
+      "neelum valley",
+      "neelum",
+      "neelam valley"
+    ],
+    "region": "Azad Kashmir",
+    "transport_cost_per_person": 5600,
+    "food_per_day_per_person": 1100,
+    "attractions": [
+      "Keran",
+      "Sharda",
+      "Upper Neelum",
+      "Kutton waterfall",
+      "Athmuqam Bazaar"
+    ],
+    "best_season": "May–September",
+    "description": "Wooded hills flank the winding Neelum River."
+  },
+  {
+    "name": "Chitral",
+    "aliases": [
+      "chitral",
+      "chitraal"
+    ],
+    "region": "Khyber Pakhtunkhwa",
+    "transport_cost_per_person": 7200,
+    "food_per_day_per_person": 1250,
+    "attractions": [
+      "Shahi Mosque",
+      "Chitral Fort exterior",
+      "Chitral Museum",
+      "Birmoghlasht",
+      "Chitral Gol National Park"
+    ],
+    "best_season": "May–September",
+    "description": "Historic streets lie beneath the Hindu Kush."
+  }
+]

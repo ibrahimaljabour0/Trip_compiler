@@ -1,0 +1,62 @@
+[
+  {
+    "id": "13-1",
+    "name": "Neelum Valley Trail Guesthouse",
+    "destination": "Neelum Valley",
+    "category": "cheap",
+    "price_per_night": 4200,
+    "rating": 4.2,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Courtyard"
+    ],
+    "image": "/static/images/hotels/stay-15.jpg",
+    "description": "A small family-run guesthouse with a shared courtyard."
+  },
+  {
+    "id": "13-2",
+    "name": "Neelum Valley Terrace Inn",
+    "destination": "Neelum Valley",
+    "category": "cheap",
+    "price_per_night": 5250,
+    "rating": 4.3,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Terrace"
+    ],
+    "image": "/static/images/hotels/stay-05.jpg",
+    "description": "A simple inn with a terrace for breakfast."
+  },
+  {
+    "id": "13-3",
+    "name": "Neelum Valley Garden Lodge",
+    "destination": "Neelum Valley",
+    "category": "mid",
+    "price_per_night": 9400,
+    "rating": 4.5,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Lounge"
+    ],
+    "image": "/static/images/hotels/stay-07.jpg",
+    "description": "A quiet lodge with a garden and guest lounge."
+  },
+  {
+    "id": "13-4",
+    "name": "Neelum Valley Summit Retreat",
+    "destination": "Neelum Valley",
+    "category": "expensive",
+    "price_per_night": 21700,
+    "rating": 4.6,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Room service"
+    ],
+    "image": "/static/images/hotels/stay-18.jpg",
+    "description": "A full-service retreat with spacious rooms."
+  }
+]

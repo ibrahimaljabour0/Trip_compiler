@@ -1,0 +1,182 @@
+[
+  {
+    "id": "6-1",
+    "name": "Swat Trail Guesthouse",
+    "destination": "Swat",
+    "category": "cheap",
+    "price_per_night": 3500,
+    "rating": 4.3,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Courtyard"
+    ],
+    "image": "/static/images/hotels/stay-15.jpg",
+    "description": "A small family-run guesthouse with a shared courtyard."
+  },
+  {
+    "id": "6-2",
+    "name": "Swat Terrace Inn",
+    "destination": "Swat",
+    "category": "cheap",
+    "price_per_night": 4550,
+    "rating": 4.4,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Terrace"
+    ],
+    "image": "/static/images/hotels/stay-13.jpg",
+    "description": "A simple inn with a terrace for breakfast."
+  },
+  {
+    "id": "6-3",
+    "name": "Swat Garden Lodge",
+    "destination": "Swat",
+    "category": "mid",
+    "price_per_night": 8700,
+    "rating": 4.5,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Lounge"
+    ],
+    "image": "/static/images/hotels/stay-24.jpg",
+    "description": "A quiet lodge with a garden and guest lounge."
+  },
+  {
+    "id": "6-4",
+    "name": "Swat Summit Retreat",
+    "destination": "Swat",
+    "category": "expensive",
+    "price_per_night": 21000,
+    "rating": 4.7,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Room service"
+    ],
+    "image": "/static/images/hotels/stay-05.jpg",
+    "description": "A full-service retreat with spacious rooms."
+  },
+  {
+    "id": "7-1",
+    "name": "Kalam Trail Guesthouse",
+    "destination": "Kalam",
+    "category": "cheap",
+    "price_per_night": 3600,
+    "rating": 4.2,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Courtyard"
+    ],
+    "image": "/static/images/hotels/stay-07.jpg",
+    "description": "A small family-run guesthouse with a shared courtyard."
+  },
+  {
+    "id": "7-2",
+    "name": "Kalam Terrace Inn",
+    "destination": "Kalam",
+    "category": "cheap",
+    "price_per_night": 4650,
+    "rating": 4.3,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Terrace"
+    ],
+    "image": "/static/images/hotels/stay-14.jpg",
+    "description": "A simple inn with a terrace for breakfast."
+  },
+  {
+    "id": "7-3",
+    "name": "Kalam Garden Lodge",
+    "destination": "Kalam",
+    "category": "mid",
+    "price_per_night": 8800,
+    "rating": 4.5,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Lounge"
+    ],
+    "image": "/static/images/hotels/stay-21.jpg",
+    "description": "A quiet lodge with a garden and guest lounge."
+  },
+  {
+    "id": "7-4",
+    "name": "Kalam Summit Retreat",
+    "destination": "Kalam",
+    "category": "expensive",
+    "price_per_night": 21100,
+    "rating": 4.6,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Room service"
+    ],
+    "image": "/static/images/hotels/stay-02.jpg",
+    "description": "A full-service retreat with spacious rooms."
+  },
+  {
+    "id": "8-1",
+    "name": "Malam Jabba Trail Guesthouse",
+    "destination": "Malam Jabba",
+    "category": "cheap",
+    "price_per_night": 3700,
+    "rating": 4.2,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Courtyard"
+    ],
+    "image": "/static/images/hotels/stay-16.jpg",
+    "description": "A small family-run guesthouse with a shared courtyard."
+  },
+  {
+    "id": "8-2",
+    "name": "Malam Jabba Terrace Inn",
+    "destination": "Malam Jabba",
+    "category": "cheap",
+    "price_per_night": 4750,
+    "rating": 4.4,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Terrace"
+    ],
+    "image": "/static/images/hotels/stay-19.jpg",
+    "description": "A simple inn with a terrace for breakfast."
+  },
+  {
+    "id": "8-3",
+    "name": "Malam Jabba Garden Lodge",
+    "destination": "Malam Jabba",
+    "category": "mid",
+    "price_per_night": 8900,
+    "rating": 4.5,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Lounge"
+    ],
+    "image": "/static/images/hotels/stay-09.jpg",
+    "description": "A quiet lodge with a garden and guest lounge."
+  },
+  {
+    "id": "8-4",
+    "name": "Malam Jabba Summit Retreat",
+    "destination": "Malam Jabba",
+    "category": "expensive",
+    "price_per_night": 21200,
+    "rating": 4.7,
+    "amenities": [
+      "Breakfast",
+      "Private bathroom",
+      "Room service"
+    ],
+    "image": "/static/images/hotels/stay-23.jpg",
+    "description": "A full-service retreat with spacious rooms."
+  }
+]
